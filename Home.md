@@ -20,3 +20,5 @@ Documentation Library for Senior Project
 Discuss Week-2 & Week-3 Both would be Use Case Diagrams
 
 Week-5 ERD is an exported image I need to wait until we've finalized the ERD to export
+
+Week-6 finish activity diagram then export
