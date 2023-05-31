@@ -1,1 +1,1 @@
-- [Heuristic Evaluation](https://github.com/JohnsonL104/recipi-documentation/blob/main/Documentation/recipi_erd.pdf)
+- [Entity Relation Diagram](https://github.com/JohnsonL104/recipi-documentation/blob/main/Documentation/recipi_erd.pdf)
