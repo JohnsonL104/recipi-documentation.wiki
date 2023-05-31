@@ -18,3 +18,5 @@ Documentation Library for Senior Project
 
 *TODO: Move these to their proper weeks*
 Discuss Week-2 & Week-3 Both would be Use Case Diagrams
+
+Week-4 ERD is an exported image I need to wait until we've finalized the ERD to export
