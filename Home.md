@@ -17,5 +17,4 @@ Documentation Library for Senior Project
 |[Week 10](https://github.com/JohnsonL104/recipi-documentation/wiki/Week10.md)|
 
 *TODO: Move these to their proper weeks*
-- [Use Case Diagram](https://github.com/JohnsonL104/recipi/blob/main/Documentation/Use%20Case%20Diagrams.pdf)
-- [Figma Prototype](https://www.figma.com/file/e9YWVZAdcxFBOKq32aSEnq/Foodi-Prototype?node-id=0%3A1&t=OUe9Yzhn4aXebbFb-1)
+Discuss Week-2 & Week-3 Both would be Use Case Diagrams
