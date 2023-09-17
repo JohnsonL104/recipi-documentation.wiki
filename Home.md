@@ -13,5 +13,5 @@ Documentation Library for Senior Project
 |[Week 6](https://github.com/JohnsonL104/recipi-documentation/wiki/Week6.md)|[Week 6](https://github.com/JohnsonL104/recipi-documentation/wiki/Final-Week-6)|
 |[Week 7](https://github.com/JohnsonL104/recipi-documentation/wiki/Week7.md)|[Week 7](https://github.com/JohnsonL104/recipi-documentation/wiki/Final-Week-7)|
 |[Week 8](https://github.com/JohnsonL104/recipi-documentation/wiki/Week8.md)|[Week 8](https://github.com/JohnsonL104/recipi-documentation/wiki/Final-Week-8)|
-|[Week 9](https://github.com/JohnsonL104/recipi-documentation/wiki/Week9.md)|[Week 9](https://github.com/JohnsonL104/recipi-documentation/wiki/Week-9)|
+|[Week 9](https://github.com/JohnsonL104/recipi-documentation/wiki/Week9.md)|[Week 9](https://github.com/JohnsonL104/recipi-documentation/wiki/Final-Week-9)|
 |[Week 10](https://github.com/JohnsonL104/recipi-documentation/wiki/Week10.md)| Nothing For Week 10 |
