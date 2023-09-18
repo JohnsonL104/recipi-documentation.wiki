@@ -3,7 +3,7 @@ Welcome to the recipi-documentation wiki!
 # Recipi - Documentation
 Documentation Library for Senior Project
 
-|Assignment Week         |Final Assignment Week   |
+|Planning Assignment Week |Final Assignment Week   |
 | :--------------------: | :--------------------: |
 |[Week 1](https://github.com/JohnsonL104/recipi-documentation/wiki/Week-1)|[Week 1](https://github.com/JohnsonL104/recipi-documentation/wiki/Final-Week-1)|
 |[Week 2](https://github.com/JohnsonL104/recipi-documentation/wiki/Week2.md)|[Week 2](https://github.com/JohnsonL104/recipi-documentation/wiki/Final-Week-2)|
