@@ -1,5 +1,9 @@
 Welcome to the recipi-documentation wiki!
 
+Recipi App Project Link - coming soon (Recipi-PWA)
+
+[Recipi API Project Link](https://github.com/dcook3/Recipi-API) (Recipi-API)
+
 # Recipi - Documentation
 Documentation Library for Senior Project
 
